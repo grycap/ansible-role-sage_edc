@@ -81,6 +81,12 @@
     regexp: '^DASHBOARD_USER_PASS='
     line: "DASHBOARD_USER_PASS={{ dashboard_password }}"
 
+- name: Update CREATE_DASHBOARD_USER in .env
+  lineinfile:
+    path: /opt/edc/deployment/instruction/docker/.env
+    regexp: '^CREATE_DASHBOARD_USER='
+    line: "CREATE_DASHBOARD_USER=true"
+
 - name: Update REALM_NAME in .env
   lineinfile:
     path: /opt/edc/deployment/instruction/docker/.env
