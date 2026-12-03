@@ -13,3 +13,4 @@ password_env_vars:
   - CONNECTOR_API_KEY
 use_custom_identity_provider_image: false
 realm_name: 'sage'
+connector_version: 'latest'
